@@ -1,6 +1,6 @@
 ---
 name: seo-vs-ads
-description: 'Matches Google Ads search terms with Search Console queries for the same dates. Shows paid terms where the site already ranks high, paid terms that convert but have no organic page, and a safe way to test spending less. Use when asked "am I paying for clicks I could get for free", "SEO vs ads overlap", "should I bid on my brand", "which ad keywords need an SEO page". Reads only, never changes ads.'
+description: 'SEO vs PPC overlap check with Ryze AI: match Google Ads search terms with Search Console queries, and find paid clicks you may get for free and ad keywords that need an SEO page. Use when asked "am I paying for clicks I could get for free", "SEO vs ads overlap", "should I bid on my brand", "which ad keywords need an SEO page". Reads only, never changes ads.'
 ---
 
 # SEO vs ads

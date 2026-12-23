@@ -1,6 +1,6 @@
 ---
 name: seo-content-brief
-description: 'Writes a brief for one search-focused page: update or new page, reader intent, title, outline, questions to answer, facts to collect and internal links from the existing site. Uses Search Console queries, Google keyword volumes and pasted top results. Use when asked "write a content brief", "outline an article to rank for this keyword", "what should this page cover". To choose the keyword first, use seo-keyword-research.'
+description: 'SEO content brief with Ryze AI: plan a page or article with search intent, title, outline, questions to answer and internal links from your own site. Uses Search Console queries, Google keyword volumes and pasted top results. Use when asked "write a content brief", "outline an article to rank for this keyword", "what should this page cover". To choose the keyword first, use seo-keyword-research.'
 ---
 
 # SEO content brief

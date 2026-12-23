@@ -1,6 +1,6 @@
 ---
 name: seo-keyword-research
-description: 'Finds keywords for a topic or site with Google search volumes, removes the ones that do not fit, groups the rest by page, and shows which pages to improve and which to create. Use when asked "find keywords for my site", "keyword research for this topic", "what should I rank for", "build a keyword plan". To plan one page in detail, use seo-content-brief.'
+description: 'Keyword research with Ryze AI: find keywords for your topic or website with Google search volume, group them by page, and see which pages to improve and which to create. Use when asked "find keywords for my site", "keyword research for this topic", "what should I rank for", "build a keyword plan". To plan one page in detail, use seo-content-brief.'
 ---
 
 # SEO keyword research
