@@ -1,8 +1,8 @@
 {
   "name": "ryze-seo",
   "displayName": "SEO by Ryze AI",
-  "version": "1.0.0",
-  "description": "Reviews your site's SEO health, finds and groups keywords, compares Google positions between two periods, writes content briefs, and shows where search ads and free results overlap. Works from live data in Ryze AI (Search Console, Analytics, Google Ads) or from your files. Can update page titles and descriptions in WordPress or Shopify, only after you approve each change.",
+  "version": "1.0.1",
+  "description": "SEO plugin for Claude by Ryze AI. Run an SEO audit of your website, do keyword research, track keyword rankings, write SEO content briefs and compare SEO with paid search (SEO vs PPC). The Ryze AI SEO MCP reads live Google Search Console, Google Analytics (GA4) and Google Ads keyword data, or you can upload exports. Find keywords close to page one, pages with low CTR and weak meta descriptions. Ryze AI edits WordPress or Shopify SEO titles only after you approve each change.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
