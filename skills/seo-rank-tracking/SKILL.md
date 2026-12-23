@@ -1,6 +1,6 @@
 ---
 name: seo-rank-tracking
-description: 'Keyword rank tracking with Ryze AI: compare average Google positions between two periods in Search Console, and see which keywords moved up, moved down, appeared or are missing. Works for a fixed keyword list or the whole site. Use when asked "how are my rankings", "what moved this month", "track these keywords", "did the update change my positions". To plan what to rank for, use seo-keyword-research.'
+description: 'Keyword position report: compares average Google positions between two periods in Search Console, and shows which keywords moved up, moved down, appeared or are missing. Works for a fixed keyword list or the whole site. Use when asked "how are my rankings", "what moved this month", "track these keywords", "did the update change my positions". To plan what to rank for, use seo-keyword-research.'
 ---
 
 # SEO rank tracking

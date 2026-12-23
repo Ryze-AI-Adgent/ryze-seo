@@ -1,6 +1,6 @@
 ---
 name: seo-site-audit
-description: 'SEO audit of your website with Ryze AI: review organic search traffic, main pages, losing pages, titles and meta descriptions with Google Search Console and Google Analytics (GA4) data. Gives one ranked fix list and can update page titles and descriptions in WordPress or Shopify after approval. Use when asked "audit my site", "SEO health check", "what should I fix first for SEO", "are my page titles good". For one sudden drop or one missing page, use a Search Console skill if installed.'
+description: 'SEO audit report for your website: shows organic search traffic, main pages, losing pages, titles and meta descriptions from Google Search Console and Google Analytics (GA4) data. Gives one ranked fix list and can update page titles and descriptions in WordPress or Shopify after approval. Use when asked "audit my site", "SEO health check", "what should I fix first for SEO", "are my page titles good". For one sudden drop or one missing page, use a Search Console skill if installed.'
 ---
 
 # SEO site audit
