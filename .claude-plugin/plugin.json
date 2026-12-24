@@ -1,13 +1,13 @@
 {
   "name": "ryze-seo",
   "displayName": "SEO by Ryze AI",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "SEO reporting from your own website data. Reads Google Search Console, Google Analytics (GA4) and Google Ads keyword data, and shows organic clicks, average positions, search volume, pages with low CTR and the overlap between organic and paid search (SEO vs PPC). Also drafts keyword lists and content briefs. Works with live data through the Ryze AI MCP connector or with your exports. Any edit to WordPress or Shopify titles and descriptions needs your approval.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
   },
-  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-seo",
+  "homepage": "https://www.get-ryze.ai/?utm_source=plugin_directory&utm_medium=plugin&utm_campaign=ryze-seo",
   "repository": "https://github.com/Ryze-AI-Adgent/ryze-seo",
   "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
   "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",

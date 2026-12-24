@@ -1,6 +1,6 @@
 # SEO by Ryze AI
 
-Ask Claude about your site and get answers from your own search data. This plugin reviews the health of your site, finds keywords worth a page, compares your Google positions between two periods, writes content briefs, and shows where search ads and free results overlap. Every answer starts with the main point, shows the numbers and dates behind it, and says what was not checked. If a review finds a weak page title or description, Claude can update it in WordPress or Shopify after you approve the exact text.
+Ask your AI assistant about your site and get answers from your own search data. This plugin reviews the health of your site, finds keywords worth a page, compares your Google positions between two periods, writes content briefs, and shows where search ads and free results overlap. Every answer starts with the main point, shows the numbers and dates behind it, and says what was not checked. If a review finds a weak page title or description, the assistant can update it in WordPress or Shopify after you approve the exact text.
 
 ## What you can ask
 
@@ -12,7 +12,7 @@ Ask Claude about your site and get answers from your own search data. This plugi
 
 ## Skills
 
-| Skill | Ask Claude | What you get |
+| Skill | What to ask | What you get |
 |---|---|---|
 | `seo-site-audit` | "Do an SEO health check" | One ranked fix list, with optional title and description updates |
 | `seo-keyword-research` | "What should I rank for?" | Keyword groups with volumes, and a page to improve or create for each |
@@ -22,18 +22,18 @@ Ask Claude about your site and get answers from your own search data. This plugi
 
 ## What you need
 
-- **For live data:** a Ryze AI account with an active plan or trial, and Google Search Console connected in it. Google Ads adds search volumes and is needed for `seo-vs-ads`. Google Analytics 4 adds results from organic visits. WordPress or Shopify lets Claude read your existing pages and update titles.
+- **For live data:** a Ryze AI account with an active plan or trial, and Google Search Console connected in it. Google Ads adds search volumes and is needed for `seo-vs-ads`. Google Analytics 4 adds results from organic visits. WordPress or Shopify lets the assistant read your existing pages and update titles.
 - **For files:** exports from Search Console, Keyword Planner, Google Ads or your SEO tool, as CSV, Excel or pasted tables. No account is needed.
 
-The plugin has no backlink data, competitor rankings or live search result pages. You can add an export or paste results, and Claude will use them.
+The plugin has no backlink data, competitor rankings or live search result pages. You can add an export or paste results, and the assistant will use them.
 
 ## How it connects
 
-The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, Claude asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. Claude then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
+The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, your AI assistant asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. The assistant then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
 
 ## What the server can do
 
-All Ryze AI plugins share one server, so it has more tools than this plugin needs. Claude can see them once you sign in. They work only on platforms you connected.
+All Ryze AI plugins share one server, so it has more tools than this plugin needs. Your assistant can see them once you sign in. They work only on platforms you connected.
 
 - **Read:** campaigns, spend and results from Google Ads, Meta Ads, Microsoft Ads, TikTok Ads and LinkedIn Ads; ads in the public Meta Ad Library; Google Analytics 4 and Search Console reports; Google Drive files and sheets; Shopify products, content and order totals; WordPress posts and pages.
 - **Change ads:** turn campaigns, ad groups or ad sets, ads and keywords on or off, change budgets and keyword bids, add keywords, create and edit Google search ads, upload images to Google Ads, and apply or dismiss Google Ads recommendations.
@@ -48,9 +48,9 @@ It has no tools that control a web browser.
 
 ## Stay in control
 
-The skills tell Claude to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
+The skills tell the assistant to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
 
-- open the settings of this connector in Claude and block the tools you do not want, or have Claude ask before using them;
+- open the connector settings in your AI app and, where the app allows it, block the tools you do not want or require a confirmation before they run;
 - connect only the platforms you need;
 - work from files and not sign in at all.
 
